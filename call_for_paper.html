@@ -1,217 +1,172 @@
 <!DOCTYPE html>
-<html>
-    <head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <link rel="icon" href="images/logo_o_png.ico"><title>Welcome to PBVS '26</title>
-        
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="./css/bootstrap.min.css">
-        <script src="./css/jquery.min.js.descarga"></script>
-        <script src="./css/bootstrap.min.js.descarga"></script>
-        <script src="./js/scrolling-nav.js"></script>
-        <link href="./css/font-awesome.min.css" rel="stylesheet" type="text/css">
-        <link href="./css/style.css" rel="stylesheet" type="text/css">
-        <link href="./css/scrolling-nav.css" rel="stylesheet">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-        <link href="css/modern.css" rel="stylesheet" type="text/css">
-    <style>
-        #content li {
-           margin-left:-20px;  
-        }
-        .gold-sponsor-badge {
-            color: #b8860b;
-            font-weight: bold;
-            font-size: 16px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-        }
-        .sponsor-card {
-            display: inline-block;
-            margin: 15px auto;
-            padding: 25px 60px;
-            border: 3px solid #d4a017;
-            border-radius: 10px;
-            background: linear-gradient(135deg, #fffef7 0%, #fff9e6 100%);
-            box-shadow: 0 2px 8px rgba(212,160,23,0.2);
-        }
-        .sponsor-name {
-            font-size: 32px;
-            font-weight: bold;
-            color: #222;
-            letter-spacing: 3px;
-            margin: 0;
-        }
-    </style>
-    </head>
-
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Call for Papers | PBVS 2027</title>
+    <meta name="description" content="23rd IEEE/CVF CVPR Workshop on Perception Beyond the Visible Spectrum (PBVS 2027), Seattle, WA.">
+    <link rel="icon" href="images/pbvs_mark.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="images/logo_o_png.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link href="css/pbvs.css" rel="stylesheet">
+</head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="container nav">
+        <a class="brand" href="index.html">
+            <img src="images/pbvs_mark.svg" alt="" width="32" height="36">
+            <span>PBVS 2027<small>23rd IEEE CVPR Workshop</small></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <nav aria-label="Main">
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="call_for_paper.html" aria-current="page">Call for Papers</a></li>
+                <li><a href="challenge.html">Challenges</a></li>
+                <li><a href="submission.html">Submission</a></li>
+                <li><a href="organization.html">Organization</a></li>
+                <li><a href="program.html">Program</a></li>
+                <li><a href="keynotes.html">Keynotes</a></li>
+                <li><a href="datasets.html">Datasets</a></li>
+                <li><a href="awards.html">Awards</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
 
-<div class="navbar navbar-default navbar-fixed-top" id="navi_bar">
+<main id="main">
+<section class="page-head">
     <div class="container">
-        <div class="navbar-header">
-            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-ex-collapse">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-            </button>
-            <a class="navbar-brand" href="history.html" style="color:rgb(111,84,153);"><span><strong>22 YEARS of PBVS</strong></span></a>
+        <h1>Call for Papers</h1>
+        <p>23rd IEEE CVPR Workshop on Perception Beyond the Visible Spectrum (PBVS 2027)</p>
+    </div>
+</section>
+<section class="section">
+    <div class="container layout-aside">
+        <div class="card justify">
+            <p>The objective of this workshop is to highlight cutting edge advances and state-of-the-art work being made in the exponentially growing field of PBVS integrating sensor processing, algorithms, and applications. PBVS involves deep theoretical research in sub-areas of image processing, machine vision, pattern recognition, machine learning, robotics, and augmented reality within and beyond the visible spectrum. Advancing vision-based systems includes frameworks and methods featured in PBVS.</p>
+            <p>The computer vision community used to focus mostly on the development of vision algorithms for object detection, tracking, and classification with visible range sensors in day and office-like environments. In the last decade, infrared (IR), depth, X-ray, and other non-visible imaging sensors were used only in special areas like medicine and defense. The relatively low interest in those sensory areas in comparison to traditional computer vision was due in part to their high cost, low resolutions, poor image quality, lack of widely available datasets, and/or lack of consideration of the advantages of the non-visible part of the spectrum. These limitations are now being overcome as sensor technology advances rapidly and sensor costs fall dramatically. Furthermore, the increasing interest in autonomous systems, where safety and reliability are a major concern, has highlighted the importance of robust perception systems. In such critical systems, sensors operating in different spectrums complement each other to overcome the limitations of each individual sensor to provide robust and reliable perception in various lighting and weather conditions.</p>
+            <p>This <strong>23rd IEEE CVPR Workshop on Perception Beyond the Visible Spectrum (PBVS&rsquo;2027)</strong> fosters connections between communities in the machine vision world ranging from public research institutes to private, defense, and federal laboratories. PBVS brings together academic pioneers, industrial and defense researchers and engineers in the field of computer vision, image analysis, pattern recognition, machine learning, signal processing, artificial intelligence, sensor exploitation, and human-computer interaction.</p>
+            <p><strong>We encourage the submission of original papers</strong> that cover the topics of interest listed below. In order to develop robust and accurate vision-based systems that operate in and beyond the visible spectrum, not only existing methods and algorithms originally developed for the visible range should be improved and adapted, but also entirely new algorithms that consider the potential advantages of non-visible ranges are certainly required. The fusion of visible and non-visible ranges, like radar and infrared images, depth images and IMU information, or thermal and visible spectrum images as well as acoustic data, is another dimension to explore for higher performance of vision-based systems.</p>
+            <p><strong>PBVS&rsquo;2027 will host seven challenges</strong> on various topics such as thermal and hyperspectral image super-resolution, multiple object tracking, object classification, image segmentation, and human pose estimation. For more information about the challenges, the datasets, the evaluation approaches, and measures as well as the deadline for participation, please visit the <a href="challenge.html">Challenges</a> page.</p>
         </div>
-        <div class="collapse navbar-collapse" id="navbar-ex-collapse">
-            <ul class="nav navbar-nav navbar-right">
-                <li ><a href="index.html"><strong>Home</strong></a></li>
-                <li class="active"><a href="call_for_paper.html"><strong>Call for Paper</strong></a></li>
-                <li><a href="challenge.html"><strong>Challenges</strong></a></li>
-                <li><a href="submission.html"><strong>Submission</strong></a></li>
-                <li><a href="organization.html"><strong>Organization</strong></a></li>
-                <li><a href="program.html"><strong>Program</strong></a></li>
-                <li><a href="keynotes.html"><strong>Keynotes</strong></a></li>
-                <li><a href="datasets.html"><strong>Datasets</strong></a></li>
-                <li><a href="awards.html"><strong>Awards</strong></a></li>
-                <li><a href="history.html"><strong>History</strong></a></li>
+        <aside>
+            
+        <div class="card">
+            <div class="card-title">Important dates</div>
+            <ul class="dates">
+                <li><span class="label">Paper submission</span><span class="date">March 5, 2027</span></li>
+                <li><span class="label">Author notification</span><span class="date">March 29, 2027</span></li>
+                <li><span class="label">Camera ready</span><span class="date">April 12, 2027</span></li>
+                <li><span class="label">Workshop day</span><span class="date">June 20, 2027 <span class="tbc">(tbc)</span></span></li>
             </ul>
         </div>
+            <div class="card">
+                <div class="card-title">Call for Papers</div>
+                <p>Download the official call for papers to share with colleagues.</p>
+                <a class="btn btn-primary" href="files/IEEECVPR_23rdPBVS2027_CallForPapers.pdf" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg> Download CfP (PDF)</a>
+            </div>
+            <div class="card">
+                <div class="card-title">Contact</div>
+                <p class="mt-0"><a href="mailto:michael.teutsch@hensoldt.net">michael.teutsch@hensoldt.net</a><br><a href="mailto:sappa@ieee.org">sappa@ieee.org</a></p>
+            </div>
+        </aside>
     </div>
-</div>
+</section>
 
-<div class="section" id="call_for_paper">
+<section class="section">
     <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-            <div class="panel panel-primary">
-                <div class="panel-heading">
-                    <h3 class="panel-title text-center">Objective &amp; Scope</h3>
-                </div>
-                <div class="panel-body" id="content">
-
-                      
-                    
-                    <p align="center"><strong><a href="files/cfp_2026.pdf" class=content target="_blank"><u>Download the CFP</u></a></strong></p>
-                    
-                    <p style="text-align: justify;">
-                    The objective of this workshop is to highlight cutting edge advances and state-of-the-art work being made in the exponentially growing field of PBVS integrating sensor processing, algorithms, and applications. PBVS involves deep theoretical research in sub-areas of image processing, machine vision, pattern recognition, machine learning, robotics, and augmented reality within and beyond the visible spectrum. Advancing vision-based systems includes frameworks and methods featured in PBVS.
-                    </p>
-
-                    <p style="text-align: justify;">
-                    The computer vision community used to focus mostly on the development of vision algorithms for object detection, tracking, and classification with visible range sensors in day and office-like environments. In the last decade, infrared (IR), depth, X-ray, and other non-visible imaging sensors were used only in special area like medicine and defense. The relatively low interest in those sensory areas in comparison to traditional computer vision was due in part to their high cost, low resolutions, poor image quality, lack of widely available datasets, and/or lack of consideration of the advantages of the non-visible part of the spectrum. These limitations are now being overcome as sensor technology advances rapidly and sensor costs fall dramatically. Furthermore, the increasing interest in autonomous systems, where safety and reliability are a major concern, has highlighted the importance of robust perception systems. In such critical systems, sensors operating in different spectrums complement each other to overcome the limitations of each individual sensor to provide robust and reliable perception in various lighting and weather conditions.
-                    </p>
-
-                    <p style="text-align: justify;">
-                    This <strong>22nd IEEE CVPR Workshop on Perception Beyond the Visible Spectrum (PBVS' 2026)</strong> fosters connections between communities in the machine vision world ranging from public research institutes to private, defense, and federal laboratories. PBVS brings together academic pioneers, industrial and defense researchers and engineers in the field of computer vision, image analysis, pattern recognition, machine learning, signal processing, artificial intelligence, sensor exploitation, and human-computer interaction.
-                    </p>
-
-                    <p style="text-align: justify;">
-                    <strong>We encourage the submission of original papers</strong> that cover the topics of interest mentioned at the bottom of this page. In order to develop robust and accurate vision-based systems that operate in and beyond the visible spectrum, not only existing methods and algorithms originally developed for the visible range should be improved and adapted, but also entirely new algorithms that consider the potential advantages of non-visible ranges are certainly required. The fusion of visible and non-visible ranges, like radar and infrared images, depth images and IMU information, or thermal and visible spectrum images as well as acoustic data, is another dimension to explore for higher performance of vision-based systems.
-                    </p>
-
-                    <p style="text-align: justify;">
-                    <strong>PBVS' 2026 will host seven challenges </strong> on various topics such as thermal and hyperspectral image super-resolution, multiple object tracking, object classification, image segmentation, and human pose estimation. For more information about the challenges, the datasets, the evaluation approaches, and measures as well as the deadline for participation, please visit the workshop website.
-                    </p>                    
-                    <p align="right">&nbsp;</p>
-
-                
-                </div>
+        <div class="section-title"><h2>Topics of interest</h2></div>
+        <div class="grid grid-3">
+            <div class="card topic-col" style="--dot:#dc2626">
+                <h3>Sensing / Imaging Technologies</h3>
+                <ul>
+                    <li>IR/EO/RGBD imaging systems</li>
+                    <li>Underwater sensing</li>
+                    <li>Multi-spectral/Satellite imaging</li>
+                    <li>Spectroscopy/Microscopy imaging</li>
+                    <li>LIDAR/LDV sensing</li>
+                    <li>Compressive sensing</li>
+                    <li>RADAR/SAR imaging</li>
+                    <li>Radiation sensing</li>
+                    <li>Active imaging; Cooperative sensing</li>
+                </ul>
             </div>
-            <div class="panel panel-primary" id="content">
-                    <div class="panel-heading">
-                        <h3 class="panel-title text-center">Important Dates</h3>
-                    </div>
-                    <div class="panel-body">
-                        
-                        <ul>
-                            
-                            <li><strong>Paper Submission: March 6th 2026</strong></li>
-                            <li><strong>Author Notification: March 19th 2026</li>
-                            <li><strong>Camera Ready: April 10th 2026</strong></li>
-                            <li><strong>PBVS Workshop: June 3rd 2026 (TBC) </strong></li>
-
-                        </ul>
-                    
-                    </div>
-                </div>
-            <div class="panel panel-primary">
-                <div class="panel-heading">
-                    <h3 class="panel-title text-center">Topics of Interest</h3>
-                </div>
-                <div class="panel-body">
-                    <div class="col-md-4" id="content">
-                            <p align="center"><strong>Sensing/Imaging Technologies</strong></p>
-                            <ul>
-                                <li>IR/EO/RGBD imaging system</li>
-                                <li>Underwater sensing</li>
-                                <li>Multi-spectral/Satellite imaging</li>
-                                <li>Spectroscopy/Microscopy imaging</li>
-                                <li>LIDAR/LDV sensing </li>
-                                <li>Compressive sensing </li>
-                                <li>RADAR/SAR imaging </li>
-                                <li>Radiation sensing</li>
-                                <li>Active imaging; Cooperative Sensing</li>
-                            </ul>
-                        </div>
-                        <div class="col-md-4" id="content">
-                            <p align="center"><strong>Applications and Systems</strong></p>
-                            <ul>
-                                <li>Surveillance and reconnaissance systems </li>
-                                <li>Unmanned autonomous systems</li>
-                                <li>Vehicle, ship, object classification</li>
-                                <li>Robotic grasping</li>
-                                <li>Vision-aided navigation and SLAM</li>
-                                <li>Night/Shadow vision </li>
-                                <li>Sensing for agriculture and food safety </li>
-                                <li>Vision-based autonomous aerial vehicles</li>
-                                <li>Lifelong &amp; Robust machine learning</li>
-                            </ul>
-                        </div>
-                        <div class="col-md-4" id="content">
-                            <p align="center"><strong>Theory and Algorithm</strong></p>
-                            <ul>
-                               <li>Deep Learning, Reinforcement Learning</li>
-                               <li>Imagery/Video exploitation</li>
-                               <li>Object/Target tracking and recognition</li>
-                               <li>Feature extraction and matching</li>
-                               <li>Activity/Pattern learning and recognition</li>
-                               <li>Multimodal/Multi-sensor/INT fusion</li>
-                               <li>Multimodal Geo-registration </li>
-                               <li>3D Reconstruction and shape modeling</li>
-                               <li>Automatic caption generation; Data labeling</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-            <!-- Sponsors Section -->
-            <div class="panel panel-primary" style="margin-top: 20px;">
-                <div class="panel-heading">
-                    <h3 class="panel-title text-center">Sponsors</h3>
-                </div>
-                <div class="panel-body" style="text-align: center; padding: 30px 20px;">
-                    <div class="gold-sponsor-badge">
-                        &#9733;&nbsp;&nbsp;Gold Sponsor&nbsp;&nbsp;&#9733;
-                    </div>
-                    <br>
-                    <div class="sponsor-card">
-                        <img src="images/trimble_logo.jpg" alt="Trimble" style="max-height: 80px; max-width: 250px;">
-                    </div>
-
-                    <div class="sponsor-description" style="margin-top: 20px; max-width: 700px; margin-left: auto; margin-right: auto; font-size: 15px; line-height: 1.6;">
-                        <p>
-                            Trimble is a global technology company that connects the physical and digital worlds, transforming the ways work gets done. With relentless innovation in precise positioning, modeling and data analytics, Trimble enables essential industries including construction, geospatial and transportation. Whether it's helping customers build and maintain infrastructure, design and construct buildings, optimize global supply chains or map the world, Trimble is at the forefront, driving productivity and progress.
-                        </p>
-                        <p>
-                            For more information about Trimble, visit:
-                            <a href="https://www.trimble.com" target="_blank">www.trimble.com</a>
-                        </p>
-                    </div>
-                </div>
-
+            <div class="card topic-col" style="--dot:#22c55e">
+                <h3>Applications &amp; Systems</h3>
+                <ul>
+                    <li>Surveillance and reconnaissance systems</li>
+                    <li>Unmanned autonomous systems</li>
+                    <li>Vehicle, ship, object classification</li>
+                    <li>Robotic grasping</li>
+                    <li>Vision-aided navigation and SLAM</li>
+                    <li>Night/Shadow vision</li>
+                    <li>Sensing for agriculture and food safety</li>
+                    <li>Vision-based autonomous aerial vehicles</li>
+                    <li>Lifelong &amp; robust machine learning</li>
+                </ul>
             </div>
-
+            <div class="card topic-col" style="--dot:#1d4ed8">
+                <h3>Theory &amp; Algorithms</h3>
+                <ul>
+                    <li>Deep learning, reinforcement learning</li>
+                    <li>Imagery/Video exploitation</li>
+                    <li>Object/Target tracking and recognition</li>
+                    <li>Feature extraction and matching</li>
+                    <li>Activity/Pattern learning and recognition</li>
+                    <li>Multimodal/Multi-sensor/INT fusion</li>
+                    <li>Multimodal geo-registration</li>
+                    <li>3D reconstruction and shape modeling</li>
+                    <li>Automatic caption generation; Data labeling</li>
+                </ul>
             </div>
         </div>
     </div>
-</div>
+</section>
+</main>
 
-
-</body></html>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>PBVS 2027</h4>
+                <p>23rd IEEE Workshop on Perception Beyond the Visible Spectrum, held in conjunction with IEEE/CVF CVPR 2027, Seattle, WA.</p>
+            </div>
+            <div>
+                <h4>Quick links</h4>
+                <ul>
+                    <li><a href="call_for_paper.html">Call for Papers</a></li>
+                    <li><a href="challenge.html">Challenges</a></li>
+                    <li><a href="submission.html">Submission</a></li>
+                    <li><a href="history.html">Past editions</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:michael.teutsch@hensoldt.net">michael.teutsch@hensoldt.net</a></li>
+                    <li><a href="mailto:sappa@ieee.org">sappa@ieee.org</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">Perception Beyond the Visible Spectrum &middot; since 2004 (formerly OTCBVS)</div>
+    </div>
+</footer>
+<script>
+    (function () {
+        var btn = document.querySelector('.nav-toggle');
+        var list = document.getElementById('nav-links');
+        btn.addEventListener('click', function () {
+            var open = list.classList.toggle('open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+    })();
+</script>
+</body>
+</html>
